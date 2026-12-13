@@ -22,6 +22,6 @@ jobs:
       - run: pytest -q
         env:
           DATABASE_URL: postgresql://dev:dev@localhost:5432/dealdemo
-      - run: python scripts/bench.py --spread 400
+      - run: PYTHONPATH=. python scripts/bench.py --spread 400
         env:
           DATABASE_URL: postgresql://dev:dev@localhost:5432/dealdemo
